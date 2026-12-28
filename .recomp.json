@@ -1,0 +1,34 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "The Simpsons Game",
+  "wikidata": "Q1139044",
+  "system": "Xbox 360",
+  "type": "recomp",
+  "original": {
+    "region": "USA/Europe"
+  },
+  "project": "The Simpsons Game for iOS",
+  "status": "released",
+  "targets": [
+    "iOS"
+  ],
+  "toolchain": "ReXGlue",
+  "approach": "Static PowerPC recompilation to ARM64 with Vulkan graphics via MoltenVK.",
+  "maintainers": [
+    {
+      "name": "DevZer0D4Y",
+      "link": "https://github.com/DevZer0D4Y"
+    }
+  ],
+  "links": [
+    {
+      "label": "Releases",
+      "url": "https://github.com/DevZer0D4Y/TheSimpsonsGame-iOS/releases"
+    },
+    {
+      "label": "Upstream project",
+      "url": "https://github.com/YesterMester/TheSimpsonsGameRecomp"
+    }
+  ],
+  "notes": "Requires iOS 16 or later. Open an Xbox 360 ISO/XISO or use the extracted disc files (Title ID 45410809). If a scripted sequence stalls at 60 FPS, switch to 30 FPS."
+}
